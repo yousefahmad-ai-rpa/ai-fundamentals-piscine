@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: ChatGPT produced a generic professional email template with placeholders for the boss's name, the subject and the reason for writing. It was not ready to send because it did not address a specific situation.
+- Improved prompt: I work at Lumio, and my manager, Marek, is coordinating the company's move to Magrathea. Write a polite, professional email asking him to confirm the exact date and time of the move, what each employee needs to prepare, which moving costs and services the company will cover, and whether there are any deadlines or special instructions. Include a clear subject line and keep the email under 150 words. Do not invent any information about the move.
+- Result: ChatGPT produced a concise email with the subject "Questions About Lumio's Move to Magrathea," addressed to Marek, asking about the schedule, employee responsibilities, covered expenses and preparation deadlines. The email was directly relevant to my situation and ready to send after adding my name.
+- What made the difference: Providing my workplace, manager's name, moving situation, specific questions and preferred tone turned a generic template into a practical professional email.
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: ChatGPT suggested a simple pasta dish with tomato sauce and a side salad. The suggestion did not specify serving sizes, preparation time or whether it was suitable for a family that was moving.
+- Improved prompt: My household has four people, including two children, and we are busy packing moving boxes for our relocation to Magrathea. Suggest one affordable, child-friendly dinner for four that takes no more than 20 minutes, uses common ingredients and requires only one pan and minimal cleanup. Give me an ingredient list with quantities, simple numbered cooking steps and the estimated total cooking time.
+- Result: ChatGPT suggested a one-pan cheesy tomato pasta for four using 300 g of pasta, 400 g of canned chopped tomatoes, 600 ml of water, 100 g of grated cheese, olive oil and seasoning. It provided short cooking instructions, estimated a 20-minute total preparation and cooking time, and required only one pan.
+- What made the difference: Specifying my family size, moving situation, available time, budget preference and limited kitchen equipment made the recipe realistic and immediately useful.
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: ChatGPT explained that pensions provide income during retirement and described common types, including state and workplace pensions. The explanation used adult financial terminology and was not tailored to a child.
+- Improved prompt: My 9-year-old child has asked why their grandmother does not work anymore and how she can still pay for things. Explain retirement and pensions in simple, reassuring English suitable for a 9-year-old. Use a familiar example, such as saving money in a piggy bank, and explain that pension money can come from savings, a workplace plan or the government, depending on the system. Keep the answer under 100 words, avoid financial jargon and do not assume which pension system their grandmother uses.
+- Result: ChatGPT explained that Grandma has retired after years of working and that a pension can provide regular money to help pay for things such as food and bills. It compared saving for retirement to putting money into a piggy bank over many years and explained that pension money can come from different sources.
+- What made the difference: Identifying the child's age, their question about Grandma and the need for a short, reassuring explanation made a complicated financial topic understandable.
